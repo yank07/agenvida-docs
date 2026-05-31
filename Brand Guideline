@@ -1,0 +1,125 @@
+---
+
+# MANUAL DE IDENTIDAD Y UI/UX: AGENVIDA 2.0
+
+## 1. Filosofía de Producto: Schoenstatt UI
+
+Agenvida no es solo un *tracker* de productividad; es un ecosistema digital para la autoeducación espiritual.
+
+En la pedagogía de Schoenstatt, el "Horario Espiritual" sirve para cultivar el **Propósito Particular** (un área de mejora personal) y aportar al **Capital de Gracias**.
+
+* **La influencia de HabitKit:** HabitKit brilla por su visualización en "mapas de calor" (estilo tablero de contribuciones de GitHub). Agenvida utilizará este mismo sistema visual: cuadrículas minimalistas donde el esfuerzo espiritual diario se vuelve tangible a través del color, sin generar estrés ni culpa.
+
+---
+
+2. Normativas del Logotipo 
+
+El logotipo es la piedra angular de la identidad. Combina el Santuario, la cruz, la "M" mariana y el "Check" de completado.
+
+### Usos Correctos y Restricciones
+
+* 
+**Versión Principal:** Isotipo a la izquierda, logotipo (agenvida) a la derecha.
+
+
+* 
+**Versión Compacta (App Icon):** Únicamente el isotipo centrado dentro de un contenedor cuadrado con bordes redondeados, ya sea sobre fondo `Iris Blue` o `Midnight Blue`.
+
+
+* **Área de Respeto:** Se debe mantener un margen vacío alrededor del logo equivalente al tamaño del isotipo para asegurar su legibilidad.
+* **Lo que NO se debe hacer:** * No distorsionar las proporciones del isotipo.
+* No cambiar la tipografía del logotipo.
+* No utilizar el logotipo sobre fondos complejos sin suficiente contraste.
+
+
+
+---
+
+3. Paleta Cromática Aplicada a UI 
+
+La paleta no solo decora, sino que comunica el estado de los hábitos dentro del *grid* interactivo.
+
+| Color | Hexadecimal | Aplicación en la Interfaz (UI) |
+| --- | --- | --- |
+| **Midnight Blue** | `#000258` | <br>**Fondo Principal (Modo Oscuro).** Transmite la profundidad y el recogimiento de la oración.
+
+ |
+| **Eerie Black** | `#262626` | Textos principales (Modo Claro) y fondos de tarjetas inactivas.
+
+ |
+| **Iris Blue** | `#444CE0` | <br>**Color Interactivo Principal.** Usado para los bloques del *tracker* cuando un hábito se cumple en un nivel estándar.
+
+ |
+| **Ombré (Gradiente)** | `#444CE0` a `#5E61E8` | <br>**Nivel de Excelencia.** Si un hábito se hace varias veces al día o se mantiene una racha perfecta, el bloque del *grid* se ilumina con este gradiente.
+
+ |
+
+(Nota: En el manual original, Midnight Blue y Periwinkle Crayola comparten el mismo hex `#000258`. En la práctica de UI, Periwinkle debería usarse bajando la opacidad al 10% o 20% para crear los cuadrados "vacíos" del tablero).
+
+---
+
+4. Tipografía y Jerarquía 
+
+* 
+**Questrial Regular (Títulos):** Para los "Organismos de Vinculaciones" y los *Dashboards*. Ejemplo: **"Mis Vinculaciones"** o **"Capital de Gracias"**.
+
+
+* 
+**Raleway Regular (Cuerpo):** Para leer descripciones largas y los botones de acción. Su trazado limpio la hace perfecta para pantallas de móviles.
+
+
+
+---
+
+## 5. Diseño de Interfaz (El Sistema de Tableros)
+
+Para lograr el estilo de HabitKit, la app se dividirá visualmente según los **Organismos de Vinculación**. Cada vinculación tendrá su propio *Grid* (cuadrícula) de seguimiento mensual:
+
+1. 
+**Vínculo con Dios (`+`)** 
+
+
+* *Ejemplo de Hábitos:* Misa, Rosario, Visita al Santuario.
+* *UI:* Cuadrícula principal en la parte superior. Ícono de cruz minimalista.
+
+
+2. 
+**Vínculo Conmigo Mismo (`0`)** 
+
+
+* *Ejemplo de Hábitos:* Ejercicio, lectura, descanso.
+* *UI:* Segunda tarjeta.
+
+
+3. 
+**Vínculo con los demás (`♡`)** 
+
+
+* *Ejemplo de Hábitos:* Actos de caridad, tiempo en familia.
+* *UI:* Tercera tarjeta.
+
+
+4. 
+**Vínculo con las cosas (Ícono de herramienta/trabajo)** 
+
+
+* *Ejemplo de Hábitos:* Ordenar el cuarto, puntualidad.
+* *UI:* Cuarta tarjeta.
+
+
+
+### Widgets para iOS/Android
+
+Una característica clave del estilo HabitKit son los Widgets. Agenvida ofrecerá widgets para la pantalla de inicio del celular, permitiendo a los usuarios ver su "Horario Espiritual" (la cuadrícula con los colores *Iris Blue*) sin tener que abrir la app, cumpliendo la promesa: *"Tu agenda espiritual. Donde y cuando la necesites."* .
+
+---
+
+## 6. Tono y "Microcopy" (La voz de la App)
+
+El diseño de la aplicación debe evitar la toxicidad de las apps de productividad modernas (que te castigan si rompes una racha). El lema de Schoenstatt ante las caídas es *"Siempre de nuevo"*.
+
+* **En lugar de decir:** *"¡Perdiste tu racha de 5 días!"*
+* **Agenvida dirá:** *"Cada día es una nueva oportunidad. Seguimos adelante."*
+* **Al completar todos los hábitos:** *"¡Excelente aporte al Capital de Gracias!"*
+
+---

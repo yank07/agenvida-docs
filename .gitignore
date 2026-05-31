@@ -1,0 +1,15 @@
+# Repos separados — no incluir como subdirectorios
+agenvida-api/
+agenvida-mobile/
+
+# Código legacy (394MB, archivado)
+Legacy/
+
+# macOS
+.DS_Store
+
+# ZIP / binarios pesados
+*.zip
+
+# Claude Code — configuración local y planes internos
+.claude/
